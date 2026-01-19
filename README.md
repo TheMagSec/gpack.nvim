@@ -13,6 +13,7 @@ a cleanup step will remove all known repository maintenance files.
 > This plugin is still in development and may not be fully functional.
 > It is modeled after the original implementation of `vim.pack` (Neovim 0.12).
 
+----
 ## Installation
 
 Clone this repository into your `pack` folder:
@@ -27,7 +28,9 @@ In your `init.lua` config file, add the following line:
 vim.gpack = require('gpack')
 ```
 
-### Usage
+----
+
+## Usage
 
 ```lua
 vim.gpack.add({
@@ -64,7 +67,9 @@ vim.gpack.add({
 > [!Note]
 > For more detailed help, run `:help gpack.nvim`.
 
-### Features
+----
+
+## Features
 
 - [x] add/install Package via `vim.gpack.add`
 - [ ] add/install Package via command `:GPack add`
